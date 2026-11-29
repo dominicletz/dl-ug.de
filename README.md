@@ -8,9 +8,9 @@ Die Erstellung und der Vertrieb von IT-Software und IT-Hardware.
 
 Dominic Letz UG
 
-Rudi-Dutschke-Straße 23
+Peschkestraße 3
 
-10969 Berlin
+12161 Berlin
 
 Handelsregister 211576
 
